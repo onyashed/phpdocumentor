@@ -1,0 +1,60 @@
+{
+    "name": "phpdocumentor/template-installer-plugin",
+    "type": "composer-plugin",
+    "license": "MIT",
+    "autoload": {
+        "psr-0": {"phpDocumentor\\Composer": "src/"}
+    },
+    "extra": {
+        "class": "phpDocumentor\\Composer\\TemplateInstallerPlugin"
+    },
+    "require": {
+        "composer-plugin-api": "^2.6.0",
+         "verygood/inhousepackage": "dev-master"
+         
+    },
+      "minimum-stability": "dev",
+    "repositories":{
+            "verygood/teamapp": {
+            "type": "path",
+            "url": "d:/xampp/htdocs/packages/teamapp",
+            "options": {
+                "symlink": true
+            }
+    }, 
+     "verygood/fintech": {
+            "type": "path",
+            "url": "d:/xampp/htdocs/packages/fintech",
+            "options": {
+                "symlink": true
+            }
+    },
+     "marwa/paymentmanager": {
+            "type": "path",
+            "url": "d:/xampp/htdocs/packages/marwa/paymentmanager",
+            "options": {
+                "symlink": true
+            }
+    },"verygood/inhousepackage": {
+            "type": "path",
+            "url": "d:/xampp/htdocs/packages/inhousepackage",
+            "options": {
+                "symlink": true
+            }
+    },
+ "asanta/task": {
+            "type": "path",
+            "url": "d:/xampp/htdocs/packages/task",
+            "options": {
+                "symlink": true
+            }
+    }},
+    "require-dev": {
+        "composer/composer": "^1.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "kylekatarnls/update-helper": true
+        }
+    }
+}
